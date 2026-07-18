@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.token.json
+*_token_cache.json
+
+# Real source material — NEVER commit books, podcasts, transcripts, summaries.
+# Only the tiny synthetic fixtures under examples/ are tracked.
+input/
+downloads/
+data/
+output/
+!examples/input/
+!examples/output/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

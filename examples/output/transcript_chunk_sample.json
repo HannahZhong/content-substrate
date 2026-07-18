@@ -1,0 +1,19 @@
+{
+  "note": "Synthetic example of one row the transcript pipeline writes to transcript_chunks. The embedding vector is truncated to 6 of 1536 dims for readability.",
+  "row": {
+    "id": "8f1c0e2a-0000-4a00-9b00-000000000001",
+    "show_name": "Example Show",
+    "season": 1,
+    "episode": 1,
+    "scene_id": "S01E01_Scene_01",
+    "target_speaker": "Mara",
+    "context_text": "Nadia: I know. I dropped it. I'm sorry.",
+    "target_text": "I'm not looking for an apology. I'm looking for a plan so it doesn't happen again.",
+    "reaction_text": "Nadia: That's fair. Let me send you something by end of day.",
+    "full_chunk": "Nadia: I know. I dropped it. I'm sorry.\nMara: I'm not looking for an apology. I'm looking for a plan so it doesn't happen again.\nNadia: That's fair. Let me send you something by end of day.",
+    "embedding": [0.0121, -0.0034, 0.0517, -0.0208, 0.0092, 0.0410, "... (1530 more) ..."],
+    "usage_count": 0,
+    "is_high_value": false,
+    "created_at": "2026-07-17T20:00:00Z"
+  }
+}

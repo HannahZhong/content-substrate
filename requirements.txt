@@ -1,0 +1,24 @@
+# Core
+openai>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+
+# Database (Postgres + pgvector)
+psycopg[binary]>=3.1.0
+psycopg-pool>=3.2.0
+pgvector>=0.2.0
+
+# Parsing / ingestion
+ebooklib>=0.18          # EPUB parsing (book pipeline)
+PyMuPDF>=1.23.0         # PDF parsing (book pipeline)
+beautifulsoup4>=4.12.0  # EPUB/HTML + reflection HTML parsing
+lxml>=4.9.0
+
+# Consolidation / clustering (reflection pipeline)
+scikit-learn>=1.3.0
+hdbscan>=0.8.33
+numpy>=1.24.0
+
+# Optional: Microsoft Graph auth for OneNote source (reflection pipeline)
+msal>=1.28.0

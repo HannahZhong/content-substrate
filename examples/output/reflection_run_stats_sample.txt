@@ -1,0 +1,38 @@
+======================================================================
+STAGE 1: Parse & Chunk (source=onenote)
+======================================================================
+Parsed 214 OneNote pages
+Date range: 2025-01-04 — 2026-06-30
+----------------------------------------------------------------------
+STAGE 1b: Segmenting multi-topic pages into talking points
+----------------------------------------------------------------------
+214 pages -> 381 single-topic reflection units
+======================================================================
+STAGE 2: Refining Agent Processing (8 concurrent workers)
+======================================================================
+Refined 381 chunks
+Filtered low-value rows: 381 -> 352 (dropped 12 errors, 17 informational)
+======================================================================
+STAGE 3: Vectorization (refined_insight only)
+======================================================================
+Generated 352 embeddings (text-embedding-3-small, dim=1536)
+======================================================================
+STAGE 4: Consolidation (semantic dedup + pattern clustering)
+======================================================================
+After dedup: 352 -> 289 canonical records
+Clusters discovered: 14
+======================================================================
+STAGE 5: Enrichment (emotional_markers, cognitive_distortions, deep_tags, severity)
+======================================================================
+Enriched 289 records
+Found 6 high-severity entries (>=7)
+======================================================================
+PIPELINE COMPLETE
+======================================================================
+Total chunks refined: 352
+After dedup: 289 canonical records
+Domain distribution: {"work": 171, "relationships": 74, "self": 44}
+Top patterns: {"conflict_avoidance": 41, "over_apologizing": 33, "scope_creep": 22}
+
+NOTE: This is a synthetic, sanitized run log. No real reflection content is
+included — only the aggregate counters the pipeline emits for observability.

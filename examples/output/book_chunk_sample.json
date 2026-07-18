@@ -1,0 +1,20 @@
+{
+  "note": "Synthetic example of one row the book pipeline writes to book_chunks. The embedding vector is truncated to 6 of 1536 dims for readability. `example_phrases` are extracted from 'Try saying:' / 'Script:' markers, then embedded alongside the chunk body so ready-to-use phrasing is weighted at retrieval time.",
+  "row": {
+    "id": "8f1c0e2a-0000-4a00-9b00-000000000002",
+    "book_title": "Handling Difficult Conversations at Work",
+    "author": "Unknown",
+    "chapter_name": "Handling Difficult Conversations at Work",
+    "category": "Managing Scope Creep",
+    "sub_category": "The trade-off framing",
+    "chunk_content": "When a request grows beyond what was agreed, the goal is to make the trade-off visible without sounding defensive. Name the new work, name what it displaces, and let the other person choose. Instead of saying \"no\", surface the cost.",
+    "example_phrases": [
+      "Happy to take that on. To hit the original deadline, which of the two current items should slip?",
+      "That's a good addition. It adds about a day \u2014 do we move the launch, or cut the reporting piece?"
+    ],
+    "embedding": [0.0333, 0.0104, -0.0271, 0.0455, -0.0018, 0.0206, "... (1530 more) ..."],
+    "usage_count": 0,
+    "is_high_value": true,
+    "created_at": "2026-07-17T20:00:00Z"
+  }
+}
